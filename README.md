@@ -50,6 +50,8 @@ Uso educacional e de análise técnica. Este indicador não constitui recomenda�
 
 C++/MQL5 port of a clustering-based support & resistance indicator (statistical / unsupervised machine-learning category) for MetaTrader 5.
 
+![Aglomerador de Níveis](screenshot.png)
+
 ### What it is
 
 The indicator applies 1D clustering to the closing price of the last `train_n` candles (default 252): each close is assigned to its nearest center, and the centers are recomputed iteratively until convergence (or an iteration cap), grouping the series into `k` clusters (3 to 5, configurable). Each cluster center becomes a horizontal support/resistance line.
